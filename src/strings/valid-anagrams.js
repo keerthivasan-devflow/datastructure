@@ -1,9 +1,9 @@
-// Approach 1 - Brute force using built-in functions
+// Approach 1 - Brute-Force Approach (using built-in functions)
 function anagram(s, t) {
   return s.split("").sort().join("") === t.split("").sort().join("");
 }
 
-// Approach 2 - optimized code implementation using hashmaps
+// Approach 2 - Optimized Code Implementation (using hashmap)
 function validAnagram(s, t) {
   if (s.length !== t.length) return false;
 
@@ -25,7 +25,7 @@ function validAnagram(s, t) {
 console.log(validAnagram("apple", "lppea"));
 console.log(validAnagram("cat", "rat"));
 
-//Approach 3 - Efficient code with a single map and reduces the space complexity
+// Approach 3 - Optimized Code Implementation (using single hashmap) - "Reduced Space Complexity"
 function validAnagram(s, t) {
   if (s.length !== t.length) return false;
 
@@ -44,7 +44,7 @@ function validAnagram(s, t) {
 console.log(validAnagram("apple", "lppea"));
 console.log(validAnagram("cat", "rat"));
 
-// Approach 4 -
+// Approach 4 - Optimized Code Implementation (using hashmap)
 function validAnagram2(s, t) {
   if (s.length !== t.length) return false;
 

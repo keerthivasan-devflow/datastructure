@@ -1,3 +1,7 @@
+// Approach 1 - Two Pointer Approach
+// Time Complexity - O(n)
+// Space Complexity - O(1)
+
 function palindrome(s) {
   s = s.toLowerCase();
   let left = 0;
@@ -13,8 +17,5 @@ function palindrome(s) {
   return s;
 }
 
-let result = palindrome("A man a plan a canal panama");
-// let result = palindrome("A race a car");
-
-if (result) console.log("palindrome!");
-else console.log("not palindrome!");
+console.log(palindrome("A man a plan a canal panama"));
+console.log(palindrome("A race a car"));

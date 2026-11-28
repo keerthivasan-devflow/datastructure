@@ -1,15 +1,17 @@
-// Approach 1 - Using built-in string methods.
+// Approach 1 - Brute-Force Approach (using built-in functions)
 // Time Complexity - O(n)
 // Space Complexity - O(n)
+
 function LastWordLengthTraditional(str) {
   str = str.trim();
   str = str.split(" ");
   return str.at(-1).length;
 }
 
-// Approach 2 - Using double while loop.
+// Approach 2 - Brute-Force Approach (using Two-While Loop)
 // Time Complexity - O(n)
 // Space Complexity - O(1)
+
 function LastWordLength(str) {
   let n = str.length - 1;
   let count = 0;
@@ -34,7 +36,7 @@ function LastWordLength(str) {
   return count;
 }
 
-// Approach 3
+// Approach 3 
 function LastWordLength(str) {
   let n = str.length - 1;
   let count = 0;
@@ -51,7 +53,10 @@ function LastWordLength(str) {
   return count;
 }
 
-// Approach 4 - Using single-while loop
+// Approach 4 - Optimized Code Implementation (using Single-While Loop)
+// Time Complexity - O(n)
+// Space Complexity - O(1)
+
 function LastWordLengthOptimized(str) {
   let n = str.length - 1;
   let count = 0;

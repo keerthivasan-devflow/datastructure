@@ -1,50 +1,49 @@
-// Approach 1 - Brute force approach using built-in functions
+// Approach 1 - Brute-Force Approach (using built-in functions)
 function palindrome(s) {
-  let filteredString = s.toLowerCase().replace(/[^a-zA-Z]/gi, "");
-  let reversedString = filteredString.split("").reverse().join("");
-  return filteredString == reversedString
-    ? "Palindrome"
-    : "Not a palindrome string";
+  let fstr = s.toLowerCase().replace(/[^a-zA-Z]/g, "");
+  let rstr = fstr.split("").reverse().join("");
+  return fstr == rstr;
 }
 
-// Approach 2 - swapping method to check whether the string is palindrome
+// Approach 2 - Brute-Force Approach (using swapping technique)
 function palindrome(s) {
   s = s.toLowerCase();
-  let filteredString = "";
+  let fstr = "";
+
   for (let i = 0; i < s.length; i++) {
     if (s[i].match(/[a-zA-Z]/gi)) {
-      filteredString += s[i];
+      fstr += s[i];
     }
   }
 
-  let reversedString = filteredString.split("");
-  let n = reversedString.length;
+  let rstr = fstr.split("");
+  let n = rstr.length;
+
   for (let i = 0; i < n / 2; i++) {
-    let temp = reversedString[i];
-    reversedString[i] = reversedString[n - 1 - i];
-    reversedString[n - 1 - i] = temp;
+    let temp = rstr[i];
+    rstr[i] = rstr[n - 1 - i];
+    rstr[n - 1 - i] = temp;
   }
 
-  return filteredString === reversedString.join("")
-    ? "Palindrome"
-    : "Not a palindrome string";
+  return fstr === rstr.join("");
 }
 
-// Approach 3 - using single for loop itself
+// Approach 3 - Optimized Code Implementation (using Single For-Loop)
 function palindrome(s) {
   s = s.toLowerCase();
-  let filteredString = "";
-  let rev = "";
+  let ftxt = "";
+  let rtxt = "";
+
   for (let i = 0; i < s.length; i++) {
-    if (s[i].match(/[a-z]/i)) {
-      filteredString += s[i];
-      rev = s[i] + rev;
+    if (s[i].match(/[a-z0-9]/)) {
+      ftxt = ftxt + s[i];
+      rtxt = s[i] + rtxt;
     }
   }
-  return rev === filteredString;
+
+  return ftxt === rtxt;
 }
 
-let testcase1 = palindrome("A man a plan a canal panama");
-let testcase2 = palindrome("A race a car");
-console.log(testcase1);
-console.log(testcase2);
+console.log(palindrome("A man, a plan, a canal: Panama"));
+console.log(palindrome("race a car"));
+console.log(palindrome(" "));

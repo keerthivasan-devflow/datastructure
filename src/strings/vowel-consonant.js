@@ -1,6 +1,7 @@
-// Approach 1 - Brute-Force Approach
+// Approach 1 - Brute-Force Approach (using hashmap)
 // Time Complexity - O(n)
 // Space Complexity - O(1)
+
 function MaxVowelsConsonants(s) {
   let hash = {};
 
@@ -28,9 +29,9 @@ function MaxVowelsConsonants(s) {
   return vowelCount + consonantCount;
 }
 
-// Approach 2 - Optimized Code - Eliminated redundant character-frequency checks by iterating over unique characters.
+// Approach 2 - Optimized Code Implementation - Eliminated redundant character-frequency checks by iterating over unique characters.
 // Time Complexity - O(n) * O(1) = O(n)
-// Even though vowels.includes() is used, it checks at most 5 elements in the array.
+// Even though vowels.includes() is used, it checks at most 5 elements in the array. 
 // Therefore, the includes() operation takes O(1) time.
 // Space Complexity - O(1).
 

@@ -1,6 +1,7 @@
 // Approach 1 - Brute-Force Approach
 // Time Complexity - O(n)
 // Space Complexity - O(1)
+
 function BalancedString(s) {
   let L = 0;
   let R = 0;
@@ -18,8 +19,11 @@ function BalancedString(s) {
   return count;
 }
 
-// Approach 2 - Instead of maintaining separate variables for "R" and "L" a single variable named 
-// "temp" is used to optimize the logic.
+// Approach 2 - Instead of maintaining separate variables for "R" and "L" a single variable
+// is used to optimize the logic - "temp".
+// Time Complexity - O(n)
+// Space Complexity - O(1)
+
 function BalancedString(s) {
   let count = 0;
   let temp = 0;

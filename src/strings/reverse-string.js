@@ -1,9 +1,9 @@
-// Approach 1 - using built-in function (Brute Force Technique)
+// Approach 1 - Brute-Force Approach (using built-in functions)
 function reverse(str) {
   return str.split("").reverse().join("");
 }
 
-// Approach 2 - using for loop with an extra space
+// Approach 2 - Brute-Force Approach (using Single-For Loop w/ extra variable)
 function reverse(str) {
   let reversed = "";
   for (let i = str.length - 1; i >= 0; i--) {
@@ -12,7 +12,7 @@ function reverse(str) {
   return reversed;
 }
 
-// Approach 3 - using for loop with an extra space
+// Approach 3 - Brute-Force Approach (using Single-For Loop w/ extra variable)
 function reverse(str) {
   let reversed = "";
   for (let i = 0; i < str.length; i++) {
@@ -21,7 +21,7 @@ function reverse(str) {
   return reversed;
 }
 
-// Approach 4 - using swapping technique
+// Approach 4 - Optimized Code Implementation (using swapping technique)
 function reverse(str) {
   let s = str.split("");
   let n = s.length;

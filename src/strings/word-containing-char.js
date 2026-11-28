@@ -1,3 +1,4 @@
+// Approach 1 - Brute-Force Approach (using built-in functions)
 function WordContainingCharacter(words, x) {
   let res = [];
   for (let i = 0; i < words.length; i++) {
@@ -8,6 +9,7 @@ function WordContainingCharacter(words, x) {
   return res;
 }
 
+// Approach 2 - Brute-Force Approach (using Two For-Loop)
 // Time Complexity - O(n * m) → where n represents the number of words in the array and m represents the length of each word.
 // Space Complexity - O(1) → because 'result' array is never used in the logic. Otherwise, it would be O(m).
 function FindWordsContainingCharacter(words, x) {
