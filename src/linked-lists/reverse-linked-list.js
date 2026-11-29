@@ -1,4 +1,3 @@
-// Reverse singly linked list
 var reverseList = function (head) {
   let prev = null;
   let curr = head;
@@ -9,5 +8,5 @@ var reverseList = function (head) {
     curr = temp;
   }
   head = prev;
-  return head; // or else simply 'return prev'
+  return head; // or else simply return 'prev' node.
 };

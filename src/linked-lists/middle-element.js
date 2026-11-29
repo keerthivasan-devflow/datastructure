@@ -1,21 +1,20 @@
-// Find the middle element in a singly linked list
-// Approach 1 - Brute force method
+// Approach 1 - Brute-Force Approach
 var middleNode = function (head) {
+  let count = 0;
   let curr = head;
-  let length = 0;
   while (curr !== null) {
-    length++;
     curr = curr.next;
+    count++;
   }
 
   let temp = head;
-  for (let i = 0; i < Math.floor(length / 2); i++) {
+  for (let i = 0; i < Math.floor(count / 2); i++) {
     temp = temp.next;
   }
   return temp;
 };
 
-// Approach 2 - using slow and fast pointer method
+// Approach 2 - Slow and Fast Pointer Approach
 // Time Complexity - O(n)
 // Space Complexity - O(1)
 MyLinkedList.prototype.middleOfLinkedList = function (head) {

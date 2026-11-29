@@ -9,10 +9,18 @@ Datastructures - Array, String, Linked Lists, Stack, Queue, Tree, Graph
 Algorithm - Greedy, Binary Search, Backtracking
 Difficulty level - MEDIUM
 
-## Recursion vs Loop
+## Linked List - Slow-Fast Pointer
 
-- Loop is used to repeat a task with certain number of times or until a certain condition met.
-- Recursion is used to break down a problem until we have a solution for a smaller problem and then use that to build a solution for the bigger problem
+Beginner
+
+1. 876. Middle of the Linked List
+2. 141. Linked List Cycle
+
+Intermediate
+
+3. 142. Linked List Cycle II
+4. 234. Palindrome Linked List
+5. 287. Find the Duplicate Number
 
 ## Shortcuts (Insta - genravi.ai)
 

@@ -1,11 +1,20 @@
+var Node = function (val) {
+  this.val = val;
+  this.next = null;
+};
+
 var MyLinkedList = function () {
   this.head = null;
   this.size = 0;
 };
 
-var Node = function (val) {
-  this.val = val;
-  this.next = null;
+MyLinkedList.prototype.get = function (index) {
+  if (index < 0 || index >= this.size) return -1;
+  let curr = this.head;
+  for (let i = 0; i < index; i++) {
+    curr = curr.next;
+  }
+  return curr.val;
 };
 
 MyLinkedList.prototype.addAtHead = function (val) {
@@ -17,9 +26,9 @@ MyLinkedList.prototype.addAtHead = function (val) {
 
 MyLinkedList.prototype.addAtTail = function (val) {
   let newnode = new Node(val);
-  if (this.head === null) {
-    this.head = newnode;
-  } else {
+
+  if (this.head === null) this.head = newnode;
+  else {
     let curr = this.head;
     while (curr.next !== null) {
       curr = curr.next;
@@ -34,30 +43,21 @@ MyLinkedList.prototype.addAtIndex = function (index, val) {
   if (index === 0) return this.addAtHead(val);
   if (index === this.size) return this.addAtTail(val);
 
-  let newnode = new Node(val);
   let curr = this.head;
   for (let i = 0; i < index - 1; i++) {
     curr = curr.next;
   }
+  let newnode = new Node(val);
   newnode.next = curr.next;
   curr.next = newnode;
-  this.size++;
-};
 
-MyLinkedList.prototype.get = function (index) {
-  if (index < 0 || index >= this.size) return -1;
-  let curr = this.head;
-  for (let i = 0; i < index; i++) {
-    curr = curr.next;
-  }
-  return curr.val;
+  this.size++;
 };
 
 MyLinkedList.prototype.deleteAtIndex = function (index) {
   if (index < 0 || index >= this.size) return;
-  if (index === 0) {
-    this.head = this.head.next;
-  } else {
+  if (index === 0) this.head = this.head.next;
+  else {
     let curr = this.head;
     for (let i = 0; i < index - 1; i++) {
       curr = curr.next;
@@ -66,12 +66,3 @@ MyLinkedList.prototype.deleteAtIndex = function (index) {
   }
   this.size--;
 };
-
-
-let list = new MyLinkedList();
-list.addAtHead(10);
-list.addAtTail(20);
-list.addAtIndex(1, 30);
-list.addAtIndex(2, 40);
-list.addAtIndex(3, 50);
-list.addAtIndex(1, 60);

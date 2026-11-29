@@ -1,33 +1,36 @@
-## One important distinction
+## Array vs Two Pointer Approach
 
-- In-place transformation generally means modifying the original array using O(1) auxiliary space.
-- Using a copy of the array requires O(n) auxiliary space, so it is generally not considered an in-place algorithm.
-  My suggestion for DSA: Focus on these three techniques first:
+- In-place transformation generally means modifying the original array using O(1) auxiliary space whereas a copy of the array requires O(n) auxiliary space, so it is generally not considered an in-place algorithm.
 
-1. Two pointers.
+Note: Focus on the following three techniques first.
+
+1. Two pointer Technique
 2. Single pointer with overwriting.
-3. Swapping.
+3. Swapping Technique
 
-## . Difference between Recursion and Divide and Conquer
+## Difference between Recursion and Divide-Conquer Technique
 
-Recursion - Divide and Conquer
-A programming technique - An algorithmic approach
-A function calls itself - A problem is divided into smaller subproblems
-Does not necessarily divide into multiple parts - Typically divides into multiple smaller parts
-May or may not combine results - Combines subproblem results
+| Recursion                                                  | Divide and Conquer                                                 |
+| ---------------------------------------------------------- | ------------------------------------------------------------------ |
+| A programming technique.                                   | An algorithmic approach.                                           |
+| A function calls itself.                                   | A problem is divided into smaller subproblems.                     |
+| Does not necessarily divide a problem into multiple parts. | Typically divides a problem into multiple smaller parts.           |
+| May or may not combine results.                            | Combines the results of subproblems to solve the original problem. |
 
-## 1. Recursion
+## Recursion vs Loop
 
-- The problem is reduced by 1 in each recursive call.
-- Each call waits for the next call to return.
-- Finally, the results are calculated while returning.
-  This is recursion, but it is not Divide and Conquer.
+A `loop` is used to repeatedly execute a block of code for a specified number of iterations or until a certain condition is met, whereas `recursion` solves a problem by breaking it down into smaller subproblems until a base case is reached and then using the returned results to build the solution to the original problem.
 
-## 2. Divide and Conquer
+## Brute-Force Approach
 
-Divide and Conquer is an algorithmic approach that follows three steps:
+A brute force algorithm is a straightforward problem-solving approach that systematically checks every possible solution until the correct one is found.
 
-1. Divide: Break a problem into smaller subproblems.
-2. Conquer: Solve those smaller subproblems.
-3. Combine: Combine their results to get the final answer.
-   It commonly uses recursion.
+- Advantages
+  - Linear Search
+  - Traveling Salesman Problem (TSP)
+  - Password Cracking
+
+- Disavantages
+  - Exhaustively test every single option.
+  - Time complexity will be very high.
+  - Simplest approach since it does not require no complex data structures or techniques to find a solution for a problem.
