@@ -9,6 +9,21 @@ Datastructures - Array, String, Linked Lists, Stack, Queue, Tree, Graph
 Algorithm - Greedy, Binary Search, Backtracking
 Difficulty level - MEDIUM
 
+## Recursion vs Loop
+
+- Loop is used to repeat a task with certain number of times or until a certain condition met.
+- Recursion is used to break down a problem until we have a solution for a smaller problem and then use that to build a solution for the bigger problem
+
+## Shortcuts (Insta - genravi.ai)
+
+- sorted array - Binary Search or Two Pointer
+- subarray or substring - Sliding Window
+- count or duplicate - Hash map
+- top k or kth largest - Heap
+- All Combinations - Backtracking
+- Shortest path or levels - BFS
+- Brackets or Next Greater - Stack
+
 # Resources | YouTube Channels
 
 - Abdul Bari YouTube channel

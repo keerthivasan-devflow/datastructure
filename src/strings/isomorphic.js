@@ -16,3 +16,4 @@ function isomorphic(s, t) {
 
 console.log(isomorphic("egg", "add"));
 console.log(isomorphic("foo", "bar"));
+console.log(isomorphic("paper", "title"));

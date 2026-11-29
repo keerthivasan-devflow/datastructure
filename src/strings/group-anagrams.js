@@ -1,44 +1,45 @@
-// Approach 1 - Brute force using built-in functions
+// Approach 1 - Brute-Force Approach (using built-in functions) - Sorted Key Technique
 // Time Complexity - O(n * m log m) where n elements and o(m log m) for sorting time complexity for each element.
 // Space Complexity - O(n * m) where n elements and m'characters for each element.
-// sortedkeys help us to identify the anagaram uniquely.
-function groupanagrams(arr) {
+
+function GroupAnagram(strs) {
   let map = {};
-  for (let i = 0; i < arr.length; i++) {
-    let sortedKeys = arr[i].split("").sort().join("");
-    if (!map[sortedKeys]) {
-      map[sortedKeys] = [arr[i]];
-    } else {
-      map[sortedKeys].push(arr[i]);
-    }
+  for (let i = 0; i < strs.length; i++) {
+    let key = strs[i].split("").sort().join("");
+    if (!map[key]) map[key] = [strs[i]];
+    else map[key].push(strs[i]);
   }
+
   return Object.values(map);
 }
 
-// Approach 2 - using hashmap optimized code implementation
+console.log(GroupAnagram(["eat", "tea", "tan", "ate", "nat", "bat"]));
+console.log(GroupAnagram([""]));
+
+// Approach 2 - Optimized Code Implementation (using hashmap) - "Reduces Time Complexity".
 // Time Complexity - O(n * m)
 // Space Complexity - O(n * m)
-function groupanagrams(arr) {
+function groupanagrams(strs) {
   let map = {};
-  for (let i = 0; i < arr.length; i++) {
-    let freqArr = Array(26).fill(0);
-    let word = arr[i];
+
+  for (let i = 0; i < strs.length; i++) {
+    let arrkey = Array(26).fill(0);
+    let word = strs[i];
+
     for (let j = 0; j < word.length; j++) {
       let index = word.charCodeAt(j) - 97;
-      freqArr[index]++;
+      arrkey[index]++;
     }
 
     let key = "";
-    for (let k = 0; k < 26; k++) {
-      key = key + String.fromCharCode(k + 97) + freqArr[k]; // key = key + "#" + freqArr[k];
+    for (k = 0; k < 26; k++) {
+      key = key + String.fromCharCode(97 + k) + arrkey[k];
     }
 
-    if (!map[key]) {
-      map[key] = [word];
-    } else {
-      map[key].push(word);
-    }
+    if (!map[key]) map[key] = [word];
+    else map[key].push(word);
   }
+
   return Object.values(map);
 }
 

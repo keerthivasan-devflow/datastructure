@@ -22,13 +22,11 @@ function validAnagram(s, t) {
   return true;
 }
 
-console.log(validAnagram("apple", "lppea"));
-console.log(validAnagram("cat", "rat"));
-
 // Approach 3 - Optimized Code Implementation (using single hashmap) - "Reduced Space Complexity"
 function validAnagram(s, t) {
   if (s.length !== t.length) return false;
 
+  let map = {};
   for (let i = 0; i < s.length; i++) {
     map[s[i]] = (map[s[i]] || 0) + 1;
     map[t[i]] = (map[t[i]] || 0) - 1;
@@ -41,11 +39,8 @@ function validAnagram(s, t) {
   return true;
 }
 
-console.log(validAnagram("apple", "lppea"));
-console.log(validAnagram("cat", "rat"));
-
 // Approach 4 - Optimized Code Implementation (using hashmap)
-function validAnagram2(s, t) {
+function validAnagram(s, t) {
   if (s.length !== t.length) return false;
 
   let map = {};
@@ -61,5 +56,6 @@ function validAnagram2(s, t) {
   return true;
 }
 
-console.log(validAnagram2("apple", "lppea"));
-console.log(validAnagram2("cat", "rat"));
+console.log(validAnagram("anagram", "nagaram"));
+console.log(validAnagram("apple", "lppea"));
+console.log(validAnagram("cat", "rat"));
