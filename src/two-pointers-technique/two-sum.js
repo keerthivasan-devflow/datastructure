@@ -11,7 +11,7 @@ function twosum(arr, target) {
   return [];
 }
 
-// Approach 2 - Two Pointer Technique
+// Approach 2 - Two Pointer Technique + Hash
 // Time Complexity - O(n)
 // Space Complexity - O(n)
 function twosum(arr, target) {

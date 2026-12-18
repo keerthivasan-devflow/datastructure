@@ -1,12 +1,3 @@
-## Array vs Two Pointer Approach
-
-- In-place transformation generally means modifying the original array using O(1) auxiliary space whereas a copy of the array requires O(n) auxiliary space, so it is generally not considered an in-place algorithm.
-
-Note: Focus on the following three techniques first.
-
-1. Two pointer Technique
-2. Single pointer with overwriting.
-3. Swapping Technique
 
 ## Difference between Recursion and Divide-Conquer Technique
 
@@ -34,3 +25,33 @@ A brute force algorithm is a straightforward problem-solving approach that syste
   - Exhaustively test every single option.
   - Time complexity will be very high.
   - Simplest approach since it does not require no complex data structures or techniques to find a solution for a problem.
+
+## Recursion
+
+divide and conquer (logarithmic time complexity takes)
+
+- merge sort
+- binary search
+- tree
+
+recursion on string
+
+- palindrome, remove characters, different ways to add parantheses
+  Example
+
+function(s, l, r){
+if(s[l]!==s[r]){
+return false
+}
+r--
+l++
+}
+
+using recursion
+function(s, l, r){
+if(s[l]!==s[r]){
+return false
+}
+return function(s, r-1, l+1)
+
+recursive stack or linked list

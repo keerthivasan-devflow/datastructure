@@ -1,3 +1,20 @@
+##  When to use hashmap or hashset?
+- find duplicates or unique elements
+- count frequencies
+- group or map elements
+- check for seen elements
+  
+## Problems
+
+- verify SUDOKU game
+- Zero stripping
+
+## Hash Map Lookup – O(1)
+
+- keys must be unique but values may be duplicated.
+- takes O(n) extra space.
+- takes lookup - O(1) either querying a key exist or not and its values.
+
 ## Set Lookup vs Insertion vs Deletion → Time Complexity – O(1)
 
 Generally, consider O(1) average time complexity, while remembering that hash-table worst-case can be O(n).
